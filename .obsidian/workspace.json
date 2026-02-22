@@ -1,0 +1,328 @@
+{
+  "main": {
+    "id": "5b11b41c31aa15de",
+    "type": "split",
+    "children": [
+      {
+        "id": "319e0111802209bb",
+        "type": "split",
+        "children": [
+          {
+            "id": "3c3e3a2403c1e3e8",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "c26257af82ceb7e0",
+                "type": "leaf",
+                "state": {
+                  "type": "components-file-view",
+                  "state": {
+                    "file": "Home.components"
+                  },
+                  "icon": "gantt-chart",
+                  "title": "Home"
+                }
+              }
+            ]
+          },
+          {
+            "id": "785add6d8d423d9d",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "6c54d406b7cfdc6f",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "terminal:terminal",
+                  "state": {
+                    "terminal:terminal": {
+                      "cwd": "/Users/song.zhenhua/Documents/project/obisidian/para-sample-vault2",
+                      "focus": false,
+                      "profile": {
+                        "args": [],
+                        "executable": "/bin/zsh",
+                        "name": "",
+                        "platforms": {
+                          "darwin": true
+                        },
+                        "pythonExecutable": "python3",
+                        "restoreHistory": false,
+                        "rightClickAction": "copyPaste",
+                        "successExitCodes": [
+                          "0",
+                          "SIGINT",
+                          "SIGTERM"
+                        ],
+                        "terminalOptions": {
+                          "documentOverride": null
+                        },
+                        "type": "integrated",
+                        "useWin32Conhost": true
+                      },
+                      "serial": null
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "terminal",
+                  "title": "终端：git add ."
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal"
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9f7f9960c6f94de2",
+    "type": "split",
+    "children": [
+      {
+        "id": "846718564602f7ee",
+        "type": "tabs",
+        "dimension": 45.11742892459827,
+        "children": [
+          {
+            "id": "a2f3896f5426f1f7",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "resource/components/views/Area 导航.md",
+                "mode": "preview",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Area 导航"
+            }
+          },
+          {
+            "id": "52f2d3242156b701",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "正泰",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "d22e41c5c4daa8a2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      },
+      {
+        "id": "69eef7710309438f",
+        "type": "tabs",
+        "dimension": 54.88257107540173,
+        "children": [
+          {
+            "id": "fca371bc7716cb1a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "82009f7c92a8569a",
+    "type": "split",
+    "children": [
+      {
+        "id": "3377601b98ad7993",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b8417c63804aa81",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Home.components",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Home 的反向链接列表"
+            }
+          },
+          {
+            "id": "4bf51b36a517c238",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Home.components",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Home 的出链列表"
+            }
+          },
+          {
+            "id": "a6147d37af98a284",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "938ed122f25892f1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Home.md"
+              },
+              "icon": "lucide-list",
+              "title": "Home 的大纲"
+            }
+          },
+          {
+            "id": "cc4eb83ae03374ef",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      },
+      {
+        "id": "a68e849f838a6126",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b9eb7793b1676a07",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 1021.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "workspaces:管理工作区布局": false,
+      "obsidian-weread-plugin:同步微信读书笔记": false,
+      "terminal:Open terminal": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false
+    }
+  },
+  "active": "6c54d406b7cfdc6f",
+  "lastOpenFiles": [
+    "Home.components",
+    "inbox/minimax 密钥.md",
+    "02-areas/books/wxread/重口味心理学.md",
+    "resource/components/views/Area 导航.md",
+    "area/journal/day/2026-02-19.md",
+    "resource/components/area/日记.components",
+    "area/journal/day/2026-01-26.md",
+    "area/journal/day",
+    "README.md",
+    "02-areas/books/wxread/我胆小如鼠（看完从胆小怯懦变得松弛强大！）.md",
+    "02-areas/books/wxread/Spring 3.0就这么简单.md",
+    "02-areas/books/wxread/如何快速了解一个行业.md",
+    "resource/components/area/书库.components",
+    "02-areas/books/wxread/都市捉妖人.md",
+    "06-journal/团队周记统计面板.md",
+    "inbox/未命名 2.base",
+    "inbox/未命名 1.base",
+    "06-journal/周记/2025-week-01-钱振飞-实际版.md",
+    "space/财政项目.md",
+    "02-areas/work/everyday/obsidianComponents.md",
+    "inbox/未命名.base",
+    "resource/components/area/生活.components",
+    "resource/components/area/pkm.components",
+    "resource/components/area/旅游.components",
+    "inbox/研究一下 Obsidian 的模板语法.md",
+    "area/work/研发/260118/260118.md",
+    "inbox/251212 .md",
+    "02-areas/work/everyday/260125 .md",
+    "02-areas/work/everyday/备忘 20251122.md",
+    "area/journal/20260125172323 .md",
+    "06-journal/周记/未命名.md",
+    "03-resources/templates/调试模板-简化版.md",
+    "area/journal/daily/2026-01-13.md",
+    "02-areas/work/everyday/claude code 注意.md",
+    "area/work/研发/本周260118/260118.md",
+    "resource/attachments/a1e18fab8dcdb6a4a396e993dbdd6ca0.jpg",
+    "resource/images/game.png",
+    "resource/attachments/Pasted image 20251226095029.png",
+    "resource/attachments/Pasted image 20251226093754.png",
+    "未命名.canvas",
+    "resource/图片素材/50f1b13b70b37f02d5a7578acdc3e606.jpg",
+    "resource/图片素材/3254002f58d97566b5ceb0e54f99aadd.jpg",
+    "resource/图片素材/0c5b0198185be7c7874b56fdb90df141.jpg",
+    "resource/图片素材/clay-banks-QPivxTs7QVU-unsplash.jpg",
+    "resource/图片素材/carolina-nichitin-5OY83OiKlNQ-unsplash.jpg",
+    "resource/图片素材/braden-collum-75XHJzEIeUc-unsplash.jpg"
+  ]
+}

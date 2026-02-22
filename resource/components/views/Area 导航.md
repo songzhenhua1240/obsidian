@@ -1,0 +1,7 @@
+- [[Home.components|🏠 主页  →]]
+- [[日记.components| 🗓 日记库 →]]
+- [[工作.components| ☁️ 工作库 →]]
+- [[旅游.components| 🛫 旅游库 →]]
+- [[书库.components| 📚 阅读库 →]]
+- [[pkm.components| 🔨 PKM 库 →]]
+-  [[生活.components|💇‍♀️ 生活库 →]]

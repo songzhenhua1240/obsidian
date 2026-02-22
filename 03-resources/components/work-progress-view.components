@@ -1,0 +1,136 @@
+{
+  "type": "components",
+  "version": "1.0",
+  "title": "工作进度总览",
+  "description": "可视化的工作进度管理和汇总组件",
+  "layout": "grid",
+  "views": [
+    {
+      "type": "kanban",
+      "title": "任务看板",
+      "config": {
+        "status": {
+          "todo": {
+            "title": "待办",
+            "color": "#e0e0e0",
+            "icon": "⏳"
+          },
+          "in-progress": {
+            "title": "进行中",
+            "color": "#ffeb3b",
+            "icon": "🔄"
+          },
+          "review": {
+            "title": "待审核",
+            "color": "#ff9800",
+            "icon": "👀"
+          },
+          "completed": {
+            "title": "已完成",
+            "color": "#4caf50",
+            "icon": "✅"
+          }
+        },
+        "group_by": "status",
+        "data_source": "tasks",
+        "filter": {
+          "tag": ["工作"],
+          "date": "today"
+        }
+      }
+    },
+    {
+      "type": "chart",
+      "title": "工作效率趋势",
+      "config": {
+        "chart_type": "line",
+        "data_source": "dataview",
+        "query": "SELECT date, completion_rate FROM '06-journal/daily' WHERE date >= this.week AND date <= this.day",
+        "x_axis": "date",
+        "y_axis": "completion_rate",
+        "title": "每日完成率趋势"
+      }
+    },
+    {
+      "type": "table",
+      "title": "项目进展",
+      "config": {
+        "data_source": "dataview",
+        "query": "SELECT file.link, status, priority, progress FROM '01-projects' WHERE status != 'archived'",
+        "columns": [
+          {"key": "file.link", "title": "项目", "type": "link"},
+          {"key": "status", "title": "状态", "type": "status"},
+          {"key": "priority", "title": "优先级", "type": "priority"},
+          {"key": "progress", "title": "进度", "type": "progress"}
+        ]
+      }
+    },
+    {
+      "type": "stats",
+      "title": "今日统计",
+      "config": {
+        "data_source": "dataview",
+        "query": "SELECT COUNT(file) as total_tasks, SUM(CASE WHEN status = 'completed' THEN 1 ELSE 0 END) as completed_tasks, ROUND(SUM(CASE WHEN status = 'completed' THEN 1 ELSE 0 END) * 100.0 / COUNT(file), 1) as completion_rate FROM tasks WHERE date = TODAY()",
+        "display": [
+          {"key": "total_tasks", "title": "总任务", "format": "{value}"},
+          {"key": "completed_tasks", "title": "已完成", "format": "{value}"},
+          {"key": "completion_rate", "title": "完成率", "format": "{value}%"}
+        ]
+      }
+    }
+  ],
+  "filters": [
+    {
+      "type": "date",
+      "key": "date",
+      "title": "日期范围"
+    },
+    {
+      "type": "tag",
+      "key": "tag",
+      "title": "标签筛选"
+    },
+    {
+      "type": "status",
+      "key": "status",
+      "title": "状态筛选"
+    }
+  ],
+  "actions": [
+    {
+      "type": "create",
+      "title": "创建日报",
+      "action": "open_template",
+      "template": "daily-work-template.md",
+      "target_path": "06-journal/daily/"
+    },
+    {
+      "type": "create",
+      "title": "创建周报",
+      "action": "open_template",
+      "template": "weekly-work-summary-template.md",
+      "target_path": "06-journal/weekly/"
+    },
+    {
+      "type": "create",
+      "title": "创建月报",
+      "action": "open_template",
+      "template": "monthly-work-summary-template.md",
+      "target_path": "06-journal/monthly/"
+    },
+    {
+      "type": "refresh",
+      "title": "刷新数据",
+      "action": "reload_component"
+    }
+  ],
+  "navigation": {
+    "home": "工作进度总览",
+    "links": [
+      {"title": "日报列表", "path": "06-journal/daily/"},
+      {"title": "周报列表", "path": "06-journal/weekly/"},
+      {"title": "月报列表", "path": "06-journal/monthly/"},
+      {"title": "项目管理", "path": "01-projects/"}
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true,
+  "readableLineLength": false,
+  "promptDelete": true,
+  "attachmentFolderPath": "resource/attachments",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "inbox",
+  "showInlineTitle": true,
+  "pdfExportSettings": {
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "showLineNumber": true
+}

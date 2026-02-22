@@ -1,0 +1,144 @@
+{
+  "type": "components",
+  "version": "1.0",
+  "title": "工作领域管理",
+  "description": "工作领域的可视化管理界面",
+  "layout": "grid",
+  "views": [
+    {
+      "type": "kanban",
+      "title": "项目看板",
+      "config": {
+        "status": {
+          "planning": {
+            "title": "规划中",
+            "color": "#9e9e9e",
+            "icon": "📋"
+          },
+          "active": {
+            "title": "进行中",
+            "color": "#2196f3",
+            "icon": "🚀"
+          },
+          "review": {
+            "title": "待审核",
+            "color": "#ff9800",
+            "icon": "👀"
+          },
+          "completed": {
+            "title": "已完成",
+            "color": "#4caf50",
+            "icon": "✅"
+          }
+        },
+        "group_by": "status",
+        "data_source": "files",
+        "filter": {
+          "path": "01-projects",
+          "tag": ["work"]
+        }
+      }
+    },
+    {
+      "type": "table",
+      "title": "任务清单",
+      "config": {
+        "data_source": "tasks",
+        "query": "WHERE area = '工作' AND due >= date(today)",
+        "columns": [
+          {"key": "text", "title": "任务", "type": "text"},
+          {"key": "due", "title": "截止日期", "type": "date"},
+          {"key": "priority", "title": "优先级", "type": "priority"},
+          {"key": "status", "title": "状态", "type": "status"}
+        ]
+      }
+    },
+    {
+      "type": "chart",
+      "title": "工作效率趋势",
+      "config": {
+        "chart_type": "line",
+        "data_source": "dataview",
+        "query": "SELECT date, completion_percentage FROM '06-journal/daily' WHERE contains(tags, '工作') AND date >= date(today) - dur(1 week)",
+        "x_axis": "date",
+        "y_axis": "completion_percentage",
+        "title": "每日完成率"
+      }
+    },
+    {
+      "type": "stats",
+      "title": "工作统计",
+      "config": {
+        "data_source": "dataview",
+        "query": "SELECT count(file) as projects, round(avg(progress), 1) as avg_progress, count(file) WHERE status = 'completed' as completed FROM '01-projects' WHERE area = 'work'",
+        "display": [
+          {"key": "projects", "title": "项目数", "format": "{value}"},
+          {"key": "avg_progress", "title": "平均进度", "format": "{value}%"},
+          {"key": "completed", "title": "已完成", "format": "{value}"}
+        ]
+      }
+    }
+  ],
+  "filters": [
+    {
+      "type": "status",
+      "key": "status",
+      "title": "项目状态"
+    },
+    {
+      "type": "priority",
+      "key": "priority",
+      "title": "优先级"
+    },
+    {
+      "type": "date",
+      "key": "date",
+      "title": "日期范围"
+    }
+  ],
+  "actions": [
+    {
+      "type": "create",
+      "title": "创建项目",
+      "action": "open_template",
+      "template": "project-template.md",
+      "target_path": "01-projects/planning/"
+    },
+    {
+      "type": "create",
+      "title": "创建日报",
+      "action": "open_template",
+      "template": "daily-work-template.md",
+      "target_path": "06-journal/daily/"
+    },
+    {
+      "type": "create",
+      "title": "创建周报",
+      "action": "open_template",
+      "template": "weekly-work-summary-template.md",
+      "target_path": "06-journal/weekly/"
+    },
+    {
+      "type": "create",
+      "title": "创建月报",
+      "action": "open_template",
+      "template": "monthly-work-summary-template.md",
+      "target_path": "06-journal/monthly/"
+    },
+    {
+      "type": "refresh",
+      "title": "刷新数据",
+      "action": "reload_component"
+    }
+  ],
+  "navigation": {
+    "home": "工作领域",
+    "links": [
+      {"title": "项目管理", "path": "01-projects/"},
+      {"title": "工作日报", "path": "06-journal/daily/"},
+      {"title": "工作周报", "path": "06-journal/weekly/"},
+      {"title": "工作月报", "path": "06-journal/monthly/"},
+      {"title": "工作资源", "path": "03-resources/templates/"}
+    ]
+  }
+}

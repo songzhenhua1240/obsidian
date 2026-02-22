@@ -1,0 +1,1 @@
+❌ 脚本执行失败：Failed to resolve module specifier '03-resources/scripts/周记数据提取脚本-简化版.js'\n\n🔧 **解决方案**：\n1. 确认已安装 Templater 插件\n2. 确认文件路径正确：03-resources/scripts/周记数据提取脚本-简化版.js\n3. 检查周记文件格式是否正确\n4. 尝试使用下方的手动查询作为备用方案
